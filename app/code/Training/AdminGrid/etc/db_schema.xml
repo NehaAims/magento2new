@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+
+<table name="training_custom_records">
+
+    <column xsi:type="int"
+            name="record_id"
+            identity="true"
+            nullable="false"/>
+
+    <column xsi:type="varchar"
+            name="title"
+            nullable="false"
+            length="255"/>
+
+    <column xsi:type="text"
+            name="description"
+            nullable="true"/>
+
+    <column xsi:type="date"
+            name="created_at"
+            nullable="false"/>
+
+    <constraint xsi:type="primary" referenceId="PRIMARY">
+        <column name="record_id"/>
+    </constraint>
+
+</table>
+
+</schema>

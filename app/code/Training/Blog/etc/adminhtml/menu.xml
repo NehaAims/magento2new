@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+
+    <menu>
+
+        <add
+            id="Training_Blog::blog"
+            title="Blog Management"
+            module="Training_Blog"
+            sortOrder="10"
+            parent="Magento_Backend::content"
+            action="trainingblog/blog/index"
+            resource="Training_Blog::blog"/>
+
+    </menu>
+
+</config>

@@ -1,0 +1,2 @@
+a:4:{s:4:"hash";s:0:"";s:5:"mtime";i:1781515110;s:6:"expire";i:9999999999;s:4:"tags";s:33:"22d_ACL_CACHE,22d_CONFIG,22d_MAGE";}
+[{"rule_id":"277","role_id":"1","resource_id":"Magento_Backend::all","privileges":null,"permission":"allow"},{"rule_id":"278","role_id":"11","resource_id":"Magento_Backend::all","privileges":null,"permission":"allow"}]

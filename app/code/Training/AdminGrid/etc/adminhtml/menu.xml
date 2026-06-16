@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="Training_AdminGrid::vendor" title="Vendor" translate="title" module="Training_AdminGrid" sortOrder="10" resource="Magento_Backend::admin"/>
+        <add id="Training_AdminGrid::records" title="Custom Records" translate="title" module="Training_AdminGrid" sortOrder="10" parent="Training_AdminGrid::vendor" action="customrecord/record/index" resource="Magento_Backend::records"/>
+    </menu>
+</config>

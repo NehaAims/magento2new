@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+
+    <table name="training_blog"
+           resource="default"
+           engine="innodb"
+           comment="Training Blog Table">
+
+        <column xsi:type="int"
+                name="blog_id"
+                nullable="false"
+                identity="true"
+                unsigned="true"
+                comment="Blog ID"/>
+
+        <column xsi:type="varchar"
+                name="title"
+                nullable="false"
+                length="255"
+                comment="Title"/>
+
+        <column xsi:type="text"
+                name="description"
+                nullable="true"
+                comment="Description"/>
+
+        <column xsi:type="date"
+                name="created_date"
+                nullable="true"
+                comment="Created Date"/>
+
+      
+
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="blog_id"/>
+        </constraint>
+
+    </table>
+
+</schema>

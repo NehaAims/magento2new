@@ -1,0 +1,18 @@
+# Magento heavy folders
+/vendor/
+/generated/
+/var/
+/pub/static/
+/pub/media/
+/pub/cache/
+
+# system files
+.env
+app/etc/env.php
+
+# logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

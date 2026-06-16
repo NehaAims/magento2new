@@ -1,0 +1,13 @@
+{
+    "training_custom_records": {
+        "column": {
+            "record_id": true,
+            "title": true,
+            "description": true,
+            "created_at": true
+        },
+        "constraint": {
+            "PRIMARY": true
+        }
+    }
+}
